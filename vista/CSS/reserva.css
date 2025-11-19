@@ -1,0 +1,94 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6f4e37, #0e0a0a);
+    color: #f5efe6;
+    padding: 40px;
+}
+
+/* TÍTULO */
+h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: #f5efe6;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(90, 59, 46, 0.9);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* CABECERA DE TABLA */
+table thead th {
+    background-color: #181716;
+    color: #f5efe6;
+    padding: 12px;
+    text-align: center;
+}
+
+/* FILAS DE LA TABLA */
+table tbody td {
+    padding: 12px;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    color: #f5efe6;
+}
+
+/* FILAS ALTERNADAS */
+table tbody tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+/* MENSAJE DE SIN DATOS */
+table tbody td[colspan] {
+    font-style: italic;
+    color: #e0d8c0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        display: none;
+    }
+
+    tbody tr {
+        margin-bottom: 15px;
+        background: rgba(90, 59, 46, 0.8);
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    tbody td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    tbody td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: calc(50% - 20px);
+        font-weight: bold;
+        text-align: left;
+        color: #f5efe6;
+    }
+}

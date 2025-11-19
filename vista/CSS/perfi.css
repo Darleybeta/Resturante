@@ -1,0 +1,77 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #6f4e37, #0e0a0a);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f5efe6;
+}
+
+/* Contenedor principal */
+.perfil-container {
+    background: rgba(90, 59, 46, 0.9);
+    padding: 40px 50px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Título principal */
+.perfil-container h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 6px rgba(5, 0, 0, 0.5);
+}
+
+/* Bienvenida */
+.perfil-bienvenida {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #ffe9d1;
+}
+
+/* Enlaces de acciones */
+.perfil-container h2 {
+    margin: 20px 0;
+    list-style: none; /* Oculta el punto del <li> */
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #ffe9d1;
+    font-size: 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Botón cerrar sesión */
+.btn-cerrar-sesion {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #181716;
+    color: #fffbe9;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-cerrar-sesion:hover {
+    background: #7e7b7b;
+}

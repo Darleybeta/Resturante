@@ -1,0 +1,88 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #6f4e37, #0e0a0a);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Contenedor para título + formulario */
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px; /* Espacio entre título y formulario */
+}
+
+/* Título */
+#Titulo {
+  text-align: center;
+  color: #f5efe6;
+  font-family: fantasy;
+  text-shadow: 2px 2px 5px rgba(5, 0, 0, 0.5);
+  font-size: 50px;
+}
+
+/* Formulario */
+.formulario {
+  background-color: #5a3b2ecb;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+}
+
+.formulario h2 {
+  text-align: center;
+  color: #0c0c0c;
+  margin-bottom: 20px;
+}
+
+.formulario label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #181818;
+}
+
+.formulario .box {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #020202;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #757370;
+  transition: border-color 0.3s ease;
+}
+
+.formulario .box:focus {
+  border-color: #1a1919;
+  outline: none;
+}
+
+.formulario input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 25px;
+  background-color: #181716;
+  color: rgb(255, 248, 248);
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.formulario input[type="submit"]:hover {
+  background-color: #7e7b7b;
+}

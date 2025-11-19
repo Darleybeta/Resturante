@@ -1,0 +1,79 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6f4e37, #0e0a0a);
+    color: #f5efe6;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    color: #f5efe6;
+    margin-bottom: 20px;
+    font-size: 32px;
+    text-shadow: 2px 2px 5px rgba(5,0,0,0.5);
+}
+
+/* Botón de nuevo pedido */
+a[href*="registrar"] {
+    display: inline-block;
+    background: #181716;
+    padding: 12px 18px;
+    color: #fff2dd;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    margin-bottom: 25px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+}
+
+a[href*="registrar"]:hover {
+    background: #7e7b7b;
+}
+
+/* TABLA */
+table {
+    width: 95%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(4px);
+    border-radius: 10px;
+    overflow: hidden;
+    color: white;
+}
+
+table th {
+    background: rgba(0,0,0,0.4);
+    padding: 12px;
+    font-size: 16px;
+}
+
+table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Filas alternadas */
+table tr:nth-child(even) {
+    background: rgba(255,255,255,0.06);
+}
+
+/* Mensaje cuando no hay datos */
+table td[colspan] {
+    color: #f5efe6;
+    font-size: 18px;
+    padding: 20px;
+}

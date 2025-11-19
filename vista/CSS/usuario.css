@@ -1,0 +1,157 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6f4e37, #0e0a0a);
+    color: #f5efe6;
+    padding: 40px;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 25px;
+    color: #f5efe6;
+    text-shadow: 2px 2px 5px rgba(5,0,0,0.5);
+}
+
+/* FORMULARIO PRINCIPAL (CREAR USUARIO) */
+.form {
+    background: rgba(90, 59, 46, 0.9);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.form input,
+.form select {
+    flex: 1 1 calc(33.3% - 10px);
+    padding: 12px;
+    background: #757370;
+    border: 1px solid #222;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+}
+
+.form input:focus,
+.form select:focus {
+    border-color: #f5efe6;
+    outline: none;
+}
+
+.form button {
+    flex: 1 1 100%;
+    background: #181716;
+    padding: 12px;
+    color: #fffbe9;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+    font-weight: bold;
+}
+
+.form button:hover {
+    background: #7e7b7b;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(4px);
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    color: #fff;
+}
+
+table th {
+    background: rgba(0,0,0,0.4);
+}
+
+table tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+/* FORMULARIOS INLINE DE EDITAR Y ELIMINAR */
+.inline {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.inline input,
+.inline select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #222;
+    background: #757370;
+    color: white;
+    font-size: 13px;
+}
+
+.inline button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+/* Botón actualizar */
+.inline button {
+    background: #181716;
+    color: #fffbe9;
+}
+
+.inline button:hover {
+    background: #7e7b7b;
+}
+
+/* Botón eliminar */
+.delete {
+    background: #9f2b2b;
+    color: white;
+}
+
+.delete:hover {
+    background: #c34040;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .inline {
+        flex-direction: column;
+    }
+    .form input,
+    .form select {
+        flex: 1 1 100%;
+    }
+}
