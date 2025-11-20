@@ -20,7 +20,7 @@ $usuario = $_SESSION['usuario'];
     <a href="registrar_reserva.php">reservar mesa</a> |
     <a href="editar_perfil.php">Editar perfil</a> |
     <a href="../HTML/menu.html">Menu</a> |
-    <a href="ReservaController.php">Mis reservas</a> |
+    <a href="../view/reservas.php">Mis reservas</a> |
     <a href="pedidos.php">Mis pedidos</a>
     <a class="logout" href="../../controlador/usuariocontroller.php?action=logout">Cerrar sesión</a>
 </div>

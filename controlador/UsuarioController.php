@@ -16,7 +16,8 @@ class UsuarioController {
 
     // Registrar usuario
     public function registrarUsuario() {
-        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $method = $_SERVER['REQUEST_METHOD'] ?? '';
+        if ($method === 'POST') {
             $nombre = $_POST['nombre'] ?? '';
             $email = $_POST['email'] ?? '';
             $password = $_POST['password'] ?? '';
@@ -33,7 +34,8 @@ class UsuarioController {
 
     // Iniciar sesión
     public function loginUsuario() {
-        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $method = $_SERVER['REQUEST_METHOD'] ?? '';
+        if ($method === 'POST') {
             $email = $_POST['email'] ?? '';
             $password = $_POST['password'] ?? '';
 
@@ -75,7 +77,8 @@ class UsuarioController {
             exit;
         }
 
-        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $method = $_SERVER['REQUEST_METHOD'] ?? '';
+        if ($method === 'POST') {
             $id = $_SESSION['usuario']['id'];
             $nombre = $_POST['nombre'] ?? '';
             $email = $_POST['email'] ?? '';
@@ -85,7 +88,6 @@ class UsuarioController {
             $exito = $this->model->actualizarPerfil($id, $nombre, $email, $telefono, $password);
 
             if ($exito) {
-                // Actualiza los datos en la sesión
                 $_SESSION['usuario']['nombre'] = $nombre;
                 $_SESSION['usuario']['email'] = $email;
                 $_SESSION['usuario']['telefono'] = $telefono;
@@ -99,9 +101,8 @@ class UsuarioController {
     }
 }
 
-
-// Ejecución directa del controlador
-if (isset($_GET['action'])) {
+// Ejecutar el controlador solo en entorno web
+if (php_sapi_name() !== 'cli' && isset($_GET['action'])) {
     $controller = new UsuarioController();
 
     switch ($_GET['action']) {
@@ -114,13 +115,12 @@ if (isset($_GET['action'])) {
         case 'logout':
             $controller->logout();
             break;
-        default:
-            echo "Acción no reconocida.";
-            break;
         case 'editar':
             $controller->editarPerfil();
             break;
-
+        default:
+            echo "Acción no reconocida.";
+            break;
     }
 }
 ?>

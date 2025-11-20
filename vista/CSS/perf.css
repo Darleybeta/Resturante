@@ -1,0 +1,90 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6f4e37, #0e0a0a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    color: #f5efe6;
+}
+
+/* TÍTULO */
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-family: fantasy;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+
+/* TABLA */
+table {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: rgba(46, 31, 23, 0.85);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+table th {
+    background-color: #3c2a21;
+    color: #f5efe6;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    background-color: rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* FILAS AL PASAR EL MOUSE */
+table tr:hover td {
+    background-color: rgba(255, 255, 255, 0.15);
+    transition: background-color 0.3s ease;
+}
+
+/* MENSAJE DE SIN DATOS */
+table td[colspan] {
+    text-align: center;
+    font-style: italic;
+    color: #f0e9dd;
+}
+
+/* BOTONES (si decides agregar acciones después) */
+.btn-accion {
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+    margin-right: 5px;
+}
+
+.btn-editar {
+    background-color: #3b6fb4;
+}
+
+.btn-editar:hover {
+    background-color: #5a8cce;
+}
+
+.btn-eliminar {
+    background-color: #b43b3b;
+}
+
+.btn-eliminar:hover {
+    background-color: #d75757;
+}

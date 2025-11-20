@@ -1,10 +1,6 @@
-<?php
+<?php if (!isset($datos)) { $datos = []; } ?>
+<link rel="stylesheet" href="../css/pedido.css">
 
-if (!isset($datos)) {
-    $datos = [];
-}
-?>
-<link rel="stylesheet" href="../CSS/pedido.css">
 <h2 style="text-align:center;">Listado de Pedidos</h2>
 
 <a href="registrar_pedido.php?accion=registrar">Nuevo Pedido</a>
@@ -19,7 +15,7 @@ if (!isset($datos)) {
         <th>Total</th>
     </tr>
 
-    <?php if (count($datos) > 0): ?>
+    <?php if (!empty($datos)): ?>
         <?php foreach ($datos as $pedido): ?>
             <tr>
                 <td><?= $pedido["id_pedido"] ?></td>
@@ -31,6 +27,8 @@ if (!isset($datos)) {
             </tr>
         <?php endforeach; ?>
     <?php else: ?>
-        <tr><td colspan="6" style="text-align:center;">No hay pedidos.</td></tr>
+        <tr>
+            <td colspan="6" style="text-align:center;">No hay pedidos.</td>
+        </tr>
     <?php endif; ?>
 </table>

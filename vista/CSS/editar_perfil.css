@@ -12,13 +12,13 @@
     padding: 10px;
     border: 1px solid #d2b48c;
     border-radius: 8px;
-    background-color: #fffaf3;
+    background-color: #523f25;
     font-size: 1rem;
 }
 
 .formulario input[type="submit"] {
     background-color: #6f4e37;
-    color: white;
+    color: rgb(87, 39, 39);
     padding: 10px;
     border: none;
     border-radius: 8px;

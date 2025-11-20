@@ -46,5 +46,25 @@ class Usuarios {
         $stmt->bindParam(":telefono", $telefono);
         return $stmt->execute();
     }
+
+    // Actualizar perfil con opción de cambiar contraseña
+    public function actualizarPerfil($id, $nombre, $email, $telefono, $password = null) {
+        if (!empty($password)) {
+            $password_hash = password_hash($password, PASSWORD_BCRYPT);
+            $sql = "UPDATE usuarios
+                    SET nombre_usuario = :nombre, email = :email, telefono = :telefono, contrasena = :password
+                    WHERE id_usuario = :id";
+            $stmt = $this->db->prepare($sql);
+            $stmt->bindParam(":id", $id);
+            $stmt->bindParam(":nombre", $nombre);
+            $stmt->bindParam(":email", $email);
+            $stmt->bindParam(":telefono", $telefono);
+            $stmt->bindParam(":password", $password_hash);
+            return $stmt->execute();
+        }
+
+        // Si no se proporcionó contraseña, reutilizar el método existente
+        return $this->actualizar($id, $nombre, $email, $telefono);
+    }
 }
 ?>

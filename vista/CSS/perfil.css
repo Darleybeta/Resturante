@@ -6,56 +6,59 @@
 }
 
 body {
-    background: linear-gradient(135deg, #6f4e37, #0e0a0a);
+    background: linear-gradient(135deg, #f5f0e1, #d6bfa7);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    color: #f5efe6;
+    color: #4b3f36;
 }
 
 /* Contenedor principal */
 .perfil-container {
-    background: rgba(90, 59, 46, 0.9);
+    background: rgba(245, 240, 230, 0.95);
     padding: 40px 50px;
     border-radius: 15px;
     width: 100%;
     max-width: 500px;
     text-align: center;
-    box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+    box-shadow: 0px 8px 20px rgba(75, 63, 54, 0.4);
 }
 
 /* Título principal */
 .perfil-container h1 {
     font-size: 40px;
     margin-bottom: 20px;
-    text-shadow: 2px 2px 6px rgba(5, 0, 0, 0.5);
+    text-shadow: 2px 2px 6px rgba(139, 109, 92, 0.5);
+    color: #5a3e2b;
 }
 
 /* Bienvenida */
 .perfil-bienvenida {
     font-size: 20px;
     margin-bottom: 30px;
-    color: #ffe9d1;
+    color: #8b6d5c;
 }
 
-/* Enlaces de acciones */
+/* Sección de enlaces / opciones */
 .perfil-container h2 {
+    font-family: Arial, Helvetica, sans-serif;
     margin: 20px 0;
-    list-style: none; /* Oculta el punto del <li> */
 }
 
 .nav-link {
+    display: block;
     text-decoration: none;
-    color: #ffe9d1;
+    color: #5a3e2b;
     font-size: 22px;
     font-weight: bold;
+    margin: 10px 0;
     transition: 0.3s;
 }
 
 .nav-link:hover {
-    color: #ffffff;
+    color: #a68570;
     text-decoration: underline;
 }
 
@@ -64,7 +67,7 @@ body {
     display: inline-block;
     margin-top: 30px;
     padding: 12px 25px;
-    background: #181716;
+    background: #8b6d5c;
     color: #fffbe9;
     border-radius: 10px;
     text-decoration: none;
@@ -73,5 +76,5 @@ body {
 }
 
 .btn-cerrar-sesion:hover {
-    background: #7e7b7b;
+    background: #a68570;
 }

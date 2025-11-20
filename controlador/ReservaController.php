@@ -3,52 +3,49 @@ require_once "../modelo/reservas.php";
 
 class ReservaController {
 
-    // Mostrar todas las reservas (RF-23)
-    public function listar() {
-        $reservas = new Reservas();
-        $datos = $reservas->listarReservas();
-        require "../vista/view/reservas.php";
-    }
+    // Mostrar todas las reservas
+ public function listar() {
+    $reservas = new Reservas();
+    $datos = $reservas->listarReservas(); // Trae todas las reservas
+    require "../vista/view/reservas.php"; // Carga la vista
+}
 
-    // Registrar una nueva reserva (RF-19 crear)
+
+    // Registrar una nueva reserva
     public function registrar() {
         if (!empty($_POST)) {
             $reservas = new Reservas();
-            $reservas->crear(
+            $id_reserva = $reservas->crear(
                 $_POST['id_cliente'],
                 $_POST['fecha_reserva'],
                 $_POST['hora_reserva'],
                 $_POST['numero_personas']
             );
 
-            // Redirige de nuevo a la lista
-            header("Location: ../controlador/ReservaController.php");
+            // Redirige a la página independiente con CSS
+            header("Location: ../vista/view/ver_reserva.php?id=" . $id_reserva);
             exit();
         }
 
         require "../vista/view/registrar_reserva.php";
     }
 
-    // Actualizar estado o modificar reserva (RF-24)
+    // Actualizar estado o modificar reserva
     public function actualizar() {
-        if (isset($_POST['id_reserva']) && isset($_POST['estado'])) {
+        if (isset($_GET['id']) && isset($_GET['estado'])) {
             $reservas = new Reservas();
-            $reservas->actualizarEstado($_POST['id_reserva'], $_POST['estado']);
+            $reservas->actualizarEstado($_GET['id'], $_GET['estado']);
         }
-
-        header("Location: ../controlador/ReservaController.php");
-        exit();
+        $this->listar();
     }
 
-    // Eliminar reserva (opcional)
+    // Eliminar reserva
     public function eliminar() {
         if (isset($_GET['id'])) {
             $reservas = new Reservas();
             $reservas->eliminar($_GET['id']);
         }
-
-        header("Location: ../controlador/ReservaController.php");
-        exit();
+        $this->listar();
     }
 }
 
