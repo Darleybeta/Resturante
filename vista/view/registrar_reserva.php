@@ -10,7 +10,8 @@
 <h2>Registrar nueva reserva</h2>
 
 
-<form action="../../controlador/ReservaController.php?accion=registrar" method="POST">
+<form method="POST" action="../../controlador/ReservaController.php?accion=registrar">
+
 
 
     <label>Cliente (ID):</label>

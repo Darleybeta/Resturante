@@ -15,7 +15,8 @@ if (!isset($_SESSION['usuario'])) {
 $usuario = $_SESSION['usuario'];
 ?>
 <div class="container">
-    <h2>Perfil de <?= htmlspecialchars($usuario['nombre']) ?></h2>
+    <h2>Perfil de <?= $_SESSION['usuario']['nombre_usuario'] ?>
+</h2>
     <p><strong>Email:</strong> <?= htmlspecialchars($usuario['email']) ?></p>
     <a href="registrar_reserva.php">reservar mesa</a> |
     <a href="editar_perfil.php">Editar perfil</a> |

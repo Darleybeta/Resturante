@@ -1,5 +1,5 @@
 <h2>Registrar Pedido</h2>
-
+<link rel="stylesheet" href="../css/pedido.css">
 <form action="../../controlador/PedidoController.php?accion=registrar" method="POST">
 
     <label>Cliente (ID):</label>

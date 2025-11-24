@@ -10,6 +10,7 @@ $platos = $controller->listarPlatos();
     <meta charset="UTF-8">
     <title>Gestion de Platos</title>
     <link rel="stylesheet" href="../CSS/plato.css">
+    <link rel="stylesheet" href="../CSS/link.css">
 </head>
 <body>
     <h1>Gestion de Platos</h1>
@@ -59,6 +60,8 @@ $platos = $controller->listarPlatos();
         </tr>
         <?php endforeach; ?>
     </table>
+<a class="link"  href="./usuarios.php">Adminitrar Usuarios</a>
+
     <?php endif; ?>
 </body>
 </html>

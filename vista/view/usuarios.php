@@ -69,5 +69,6 @@ $usuarios = $usuario->obtenerUsuarios();
             <?php endforeach; ?>
         </table>
     </div>
+    
 </body>
 </html>

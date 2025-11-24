@@ -1,0 +1,9 @@
+.link{
+
+ color: #ffdeae;
+    text-decoration: none;
+    font-weight: bold;
+display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}

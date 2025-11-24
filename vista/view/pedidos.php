@@ -1,34 +1,60 @@
-<?php if (!isset($datos)) { $datos = []; } ?>
-<link rel="stylesheet" href="../css/pedido.css">
+<?php
+require_once __DIR__ . '/../../modelo/pedido.php';
 
-<h2 style="text-align:center;">Listado de Pedidos</h2>
+$pedidoObj = new Pedido();
+$datos = $pedidoObj->listarPedidos();
+?>
 
-<a href="registrar_pedido.php?accion=registrar">Nuevo Pedido</a>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Pedidos</title>
+    <link rel="stylesheet" href="../css/pedido.css">
+</head>
+<body>
 
-<table border="1">
-    <tr>
-        <th>ID Pedido</th>
-        <th>Cliente</th>
-        <th>Plato</th>
-        <th>Cantidad</th>
-        <th>Fecha</th>
-        <th>Total</th>
-    </tr>
+<h1>Pedidos</h1>
 
-    <?php if (!empty($datos)): ?>
-        <?php foreach ($datos as $pedido): ?>
-            <tr>
-                <td><?= $pedido["id_pedido"] ?></td>
-                <td><?= $pedido["cliente"] ?></td>
-                <td><?= $pedido["plato"] ?></td>
-                <td><?= $pedido["cantidad"] ?></td>
-                <td><?= $pedido["fecha_pedido"] ?></td>
-                <td><?= $pedido["total"] ?></td>
-            </tr>
-        <?php endforeach; ?>
-    <?php else: ?>
+<table>
+    <thead>
         <tr>
-            <td colspan="6" style="text-align:center;">No hay pedidos.</td>
+            <th>ID</th>
+            <th>Cliente</th>
+            <th>Plato</th>
+            <th>Cantidad</th>
+            <th>Total</th>
+            <th>Acciones</th>
         </tr>
-    <?php endif; ?>
+    </thead>
+    <tbody>
+        <?php if (!empty($datos)): ?>
+            <?php foreach ($datos as $pedido): ?>
+                <tr>
+                    <td><?= htmlspecialchars($pedido['id_pedido']); ?></td>
+                    <td><?= htmlspecialchars($pedido['cliente']); ?></td>
+                    <td><?= htmlspecialchars($pedido['plato']); ?></td>
+                    <td><?= htmlspecialchars($pedido['cantidad']); ?></td>
+                    <td><?= htmlspecialchars($pedido['total']); ?></td>
+                    <td>
+                        <a href="ver_pedido.php?id=<?= $pedido['id_pedido']; ?>" class="btn btn-ver">Ver</a>
+                        <a href="../../controlador/PedidoController.php?accion=eliminar&id=<?= $pedido['id_pedido']; ?>" 
+                           class="btn btn-eliminar"
+                           onclick="return confirm('¿Estás seguro que quieres eliminar este pedido?');">
+                           Eliminar
+                        </a>
+                    </td>
+                </tr>
+            <?php endforeach; ?>
+        <?php else: ?>
+            <tr>
+                <td colspan="6">No hay pedidos</td>
+            </tr>
+        <?php endif; ?>
+    </tbody>
 </table>
+
+<a href="registrar_pedido.php" class="btn btn-registrar">Registrar nuevo pedido</a>
+
+</body>
+</html>

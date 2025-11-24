@@ -1,7 +1,15 @@
 <?php
-require_once "../../modelo/reservas.php";
+require_once __DIR__ . "/../../modelo/reservas.php";
 
 $reservasObj = new Reservas();
+
+// Procesar eliminación si se envía el formulario
+if (isset($_POST['eliminar_id'])) {
+    $idEliminar = $_POST['eliminar_id'];
+    $reservasObj->eliminar($idEliminar);
+}
+
+// Listar reservas
 $datos = $reservasObj->listarReservas();
 ?>
 
@@ -38,7 +46,13 @@ $datos = $reservasObj->listarReservas();
                     <td><?= htmlspecialchars($reserva['numero_personas']); ?></td>
                     <td>
                         <a href="ver_reserva.php?id=<?= $reserva['id_reserva']; ?>" class="btn btn-ver">Ver</a>
-                        <a href="?accion=eliminar&id=<?= $reserva['id_reserva']; ?>" class="btn btn-eliminar">Eliminar</a>
+                        
+                        <!-- Formulario de eliminar -->
+                        <form method="POST" style="display:inline;" onsubmit="return confirm('¿Seguro que quieres eliminar esta reserva?');">
+                            <input type="hidden" name="eliminar_id" value="<?= $reserva['id_reserva']; ?>">
+                            <button type="submit" class="btn btn-eliminar">Eliminar</button>
+                        </form>
+                        
                     </td>
                 </tr>
             <?php endforeach; ?>
