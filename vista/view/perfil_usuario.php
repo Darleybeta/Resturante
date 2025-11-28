@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Perfil del Usuario</title>
     <link rel="stylesheet" href="../CSS/perfil.css">
+    <link rel="stylesheet" href="../CSS/link.css">
 </head>
 <body>
 <?php
@@ -18,12 +19,11 @@ $usuario = $_SESSION['usuario'];
     <h2>Perfil de <?= $_SESSION['usuario']['nombre_usuario'] ?>
 </h2>
     <p><strong>Email:</strong> <?= htmlspecialchars($usuario['email']) ?></p>
-    <a href="registrar_reserva.php">reservar mesa</a> |
-    <a href="editar_perfil.php">Editar perfil</a> |
-    <a href="../HTML/menu.html">Menu</a> |
-    <a href="../view/reservas.php">Mis reservas</a> |
-    <a href="pedidos.php">Mis pedidos</a>
-    <a class="logout" href="../../controlador/usuariocontroller.php?action=logout">Cerrar sesión</a>
+    <a class="link" href="registrar_reserva.php">reservar mesa</a> 
+    <a class="link" href="editar_perfil.php">Editar perfil</a> 
+    <a class="link" href="../HTML/menu.html">Menu</a> 
+    <a class="link" href="./registrar_pedido.php">Hacer un pedido</a>
+    <a class="link" class="logout" href="../../controlador/usuariocontroller.php?action=logout">Cerrar sesión</a>
 </div>
 </body>
 </html>

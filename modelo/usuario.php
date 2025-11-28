@@ -48,7 +48,7 @@ class Usuario {
         return $stmt->fetchAll(PDO::FETCH_ASSOC);
     }
 
-    // Obtener usuario por ID
+    // Obtener usuario
     public function obtenerUsuarioPorId($id) {
         $sql = "SELECT * FROM usuarios WHERE id_usuario = ?";
         $stmt = $this->db->prepare($sql);

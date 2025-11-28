@@ -10,7 +10,7 @@
 .formulario input[type="email"],
 .formulario input[type="password"] {
     padding: 10px;
-    border: 1px solid #d2b48c;
+    border: 1px solid #3f2d14;
     border-radius: 8px;
     background-color: #523f25;
     font-size: 1rem;
@@ -18,7 +18,7 @@
 
 .formulario input[type="submit"] {
     background-color: #6f4e37;
-    color: rgb(87, 39, 39);
+    color: rgb(133, 75, 75);
     padding: 10px;
     border: none;
     border-radius: 8px;
@@ -28,4 +28,7 @@
 
 .formulario input[type="submit"]:hover {
     background-color: #a0522d;
+}
+body{
+    background-color: #3f2d14;
 }

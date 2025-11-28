@@ -31,7 +31,7 @@ $usuarios = $usuario->obtenerUsuarios();
             <button type="submit">Añadir Usuario</button>
         </form>
 
-        <!-- Tabla usuarios -->
+        <!-- litar usuarios -->
         <table>
             <tr>
                 <th>ID</th><th>Nombre</th><th>Email</th><th>Teléfono</th><th>Rol</th><th>Acciones</th>

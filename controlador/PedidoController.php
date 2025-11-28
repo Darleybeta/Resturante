@@ -42,7 +42,6 @@ class PedidoController {
     }
 }
 
-// Determinar acción
 $accion = $_GET["accion"] ?? "listar";
 $controller = new PedidoController();
 

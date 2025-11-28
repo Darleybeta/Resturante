@@ -11,6 +11,7 @@ $datos = $pedidoObj->listarPedidos();
     <meta charset="UTF-8">
     <title>Lista de Pedidos</title>
     <link rel="stylesheet" href="../css/pedido.css">
+    <link rel="stylesheet" href="../CSS/link.css">
 </head>
 <body>
 
@@ -37,8 +38,8 @@ $datos = $pedidoObj->listarPedidos();
                     <td><?= htmlspecialchars($pedido['cantidad']); ?></td>
                     <td><?= htmlspecialchars($pedido['total']); ?></td>
                     <td>
-                        <a href="ver_pedido.php?id=<?= $pedido['id_pedido']; ?>" class="btn btn-ver">Ver</a>
-                        <a href="../../controlador/PedidoController.php?accion=eliminar&id=<?= $pedido['id_pedido']; ?>" 
+                        <a class="link"  href="ver_pedido.php?id=<?= $pedido['id_pedido']; ?>" class="btn btn-ver">Ver</a>
+                        <a class="link"  href="../../controlador/PedidoController.php?accion=eliminar&id=<?= $pedido['id_pedido']; ?>" 
                            class="btn btn-eliminar"
                            onclick="return confirm('¿Estás seguro que quieres eliminar este pedido?');">
                            Eliminar

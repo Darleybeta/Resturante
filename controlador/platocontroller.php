@@ -42,17 +42,17 @@ class platocontroller {
         }
     }
 
-    //  Listar todos los platos
+    //  Listar platos
     public function listarPlatos() {
         return $this->modelplato->obtenerPlatos();
     }
 
-    //  Ver plato por ID
+    //  Ver plato
     public function verPlato($id) {
         return $this->modelplato->obtenerPlatoPorId($id);
     }
 
-    //  Actualizar plato existente
+    //  Actualizar plato 
     public function actualizarPlato() {
         if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id'])) {
             $id = $_POST['id'] ?? '';
@@ -84,7 +84,7 @@ class platocontroller {
         }
     }
 
-    //  Eliminar plato por ID
+    //  Eliminar plato
     public function eliminarPlato() {
         if (isset($_GET['id'])) {
             $id = $_GET['id'];
@@ -95,7 +95,6 @@ class platocontroller {
     }
 }
 
-//  Router: ejecuta según la acción enviada
 $objeto = new platocontroller();
 
 if (isset($_GET['accion'])) {

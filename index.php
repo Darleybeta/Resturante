@@ -25,7 +25,6 @@
                     <li class="nav-item"><a class="nav-link" href="vista/HTML/reserva.html">Reserva</a></li>
                     <li class="nav-item"><a class="nav-link" href="vista/HTML/sobrenosotros.html">Sobre Nosotros</a></li>
                     <li class="nav-item"><a class="nav-link" href="vista/HTML/contacto.html">Contacto</a></li>
-                    <li class="nav-item"><a class="nav-link" href="vista/HTML/domicilio.html">Domicilios</a></li>
                     <li class="nav-item"><a class="nav-link" href="vista/view/registro.php">registrate</a>"</li>
                     <li class="nav-item"><a class="nav-link" href="./vista/view/login.php">Iniciar sesion</a>"</li>
                 </ul>

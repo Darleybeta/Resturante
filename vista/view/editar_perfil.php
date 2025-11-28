@@ -11,7 +11,9 @@ $usuario = $_SESSION['usuario'];
 <head>
     <meta charset="UTF-8">
     <title>Editar Perfil</title>
-    <link rel="stylesheet" href="../CSS/editar_perfil.css" />
+
+        <link rel="stylesheet" href="../CSS/styles.css">
+        <link rel="stylesheet" href="../CSS/link.css">
 </head>
 <body>
 <div class="container">
@@ -31,7 +33,7 @@ $usuario = $_SESSION['usuario'];
 
         <input type="submit" value="Guardar cambios">
         <br><br>
-        <a href="perfil_usuario.php">Cancelar</a>
+        <a class="link"  href="perfil_usuario.php">Cancelar</a>
     </form>
 </div>
 </body>

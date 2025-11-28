@@ -12,7 +12,7 @@ class Usuarios {
     // Registrar nuevo usuario
     public function registrar($nombre, $email, $password, $telefono = null) {
         $password_hash = password_hash($password, PASSWORD_BCRYPT);
-        $rol = "Cliente"; // Por defecto todos los nuevos son clientes
+        $rol = "Cliente";
 
         $sql = "INSERT INTO usuarios (nombre_usuario, email, contrasena, telefono, rol)
                 VALUES (:nombre, :email, :password, :telefono, :rol)";
@@ -63,7 +63,6 @@ class Usuarios {
             return $stmt->execute();
         }
 
-        // Si no se proporcionó contraseña, reutilizar el método existente
         return $this->actualizar($id, $nombre, $email, $telefono);
     }
 }

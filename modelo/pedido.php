@@ -16,7 +16,7 @@ class Pedido {
         return $stmt->execute([$id_cliente, $id_plato, $cantidad, $total]);
     }
 
-    // Listar todos los pedidos
+    // Listar pedidos
     public function listarPedidos() {
         $sql = "SELECT p.id_pedido, u.nombre_usuario AS cliente, pl.nombre AS plato,
                        p.cantidad, p.total

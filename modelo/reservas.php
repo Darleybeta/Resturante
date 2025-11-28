@@ -9,7 +9,7 @@ class Reservas {
         $this->conexion = Database::connect();
     }
 
-    // Crear reserva y devolver ID recién creado
+    // Crear reserva 
     public function crear($id_cliente, $fecha, $hora, $personas){
         $sql = "INSERT INTO reservas (id_cliente, fecha_reserva, hora_reserva, numero_personas)
                 VALUES (?,?,?,?)";
@@ -19,7 +19,7 @@ class Reservas {
         return $this->conexion->lastInsertId();
     }
 
-    // Obtener reserva por ID
+    // Obtener reserva
     public function obtenerPorId($id_reserva){
         $sql = "SELECT r.id_reserva, r.id_cliente, c.nombre AS cliente,
                        r.fecha_reserva, r.hora_reserva, r.numero_personas

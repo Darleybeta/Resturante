@@ -6,8 +6,8 @@ class ReservaController {
     // Mostrar todas las reservas
  public function listar() {
     $reservas = new Reservas();
-    $datos = $reservas->listarReservas(); // Trae todas las reservas
-    require "../vista/view/reservas.php"; // Carga la vista
+    $datos = $reservas->listarReservas(); 
+    require "../vista/view/reservas.php"; 
 }
 
 
@@ -21,8 +21,6 @@ class ReservaController {
                 $_POST['hora_reserva'],
                 $_POST['numero_personas']
             );
-
-            // Redirige a la página independiente con CSS
             header("Location: ../vista/view/ver_reserva.php?id=" . $id_reserva);
             exit();
         }
@@ -49,7 +47,6 @@ class ReservaController {
     }
 }
 
-// Determinar acción
 $accion = $_GET["accion"] ?? "listar";
 $controller = new ReservaController();
 

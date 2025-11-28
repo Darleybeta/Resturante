@@ -3,7 +3,7 @@ require_once __DIR__ . "/../../modelo/reservas.php";
 
 $reservasObj = new Reservas();
 
-// Procesar eliminación si se envía el formulario
+// eliminar si se envía el formulario
 if (isset($_POST['eliminar_id'])) {
     $idEliminar = $_POST['eliminar_id'];
     $reservasObj->eliminar($idEliminar);

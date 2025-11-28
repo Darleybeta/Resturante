@@ -22,6 +22,8 @@ if (!$datos) {
     <meta charset="UTF-8">
     <title>Detalles de la Reserva</title>
     <link rel="stylesheet" href="../CSS/estilos6.css">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    
 </head>
 <body>
     <h1>Detalles de la Reserva</h1>
@@ -32,7 +34,7 @@ if (!$datos) {
     <p><strong>Fecha:</strong> <?= htmlspecialchars($datos['fecha_reserva']); ?></p>
     <p><strong>Hora:</strong> <?= htmlspecialchars($datos['hora_reserva']); ?></p>
     <p><strong>Número de personas:</strong> <?= htmlspecialchars($datos['numero_personas']); ?></p>
-    <a href="reservas.php" class="btn-volver">Volver a Reservas</a>
+    <a href="./perfil_usuario.php" class="btn-volver">Volver</a>
 </div>
 
 </body>

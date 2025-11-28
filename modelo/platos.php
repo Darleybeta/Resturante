@@ -26,7 +26,7 @@ public function obtenerPlatos() {
     return $res->fetchAll(PDO::FETCH_ASSOC);
 }
 
-// Obtener un solo plato por ID
+// Obtener un solo plato
 public function obtenerPlatoPorId($id) {
     $sql = "SELECT * FROM platos WHERE id_plato = :id";
     $res = $this->db->prepare($sql);

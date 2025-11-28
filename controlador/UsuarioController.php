@@ -15,9 +15,9 @@ class UsuarioController {
         $this->model = new Usuario();
     }
 
-    /* =======================================
-       REGISTRAR USUARIO (registro.php)
-    ======================================= */
+
+       //REGISTRAR USUARIO
+
     public function registrarUsuario() {
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
@@ -25,7 +25,7 @@ class UsuarioController {
             $email = $_POST['email'] ?? '';
             $password = $_POST['password'] ?? '';
             $telefono = $_POST['telefono'] ?? '';
-            $rol = "Cliente"; // rol por defecto
+            $rol = "Cliente"; 
 
             if ($this->model->crearUsuarios($nombre, $email, $password, $telefono, $rol)) {
                 header("Location: ../vista/view/login.php?registro=exito");
@@ -36,9 +36,9 @@ class UsuarioController {
         }
     }
 
-    /* =======================================
-       INICIAR SESIÓN
-    ======================================= */
+
+       //INICIAR SESIÓN
+
     public function loginUsuario() {
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
@@ -63,18 +63,18 @@ class UsuarioController {
         }
     }
 
-    /* =======================================
-       CERRAR SESIÓN
-    ======================================= */
+
+       //CERRAR SESIÓN
+
     public function logout() {
         session_destroy();
         header("Location: ../vista/view/login.php");
         exit;
     }
 
-    /* =======================================
-       ACTUALIZAR USUARIO (administrador)
-    ======================================= */
+
+       //ACTUALIZAR USUARIO (administrador)
+
     public function actualizar() {
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
@@ -93,9 +93,9 @@ class UsuarioController {
         }
     }
 
-    /* =======================================
-       ELIMINAR USUARIO
-    ======================================= */
+
+       //ELIMINAR USUARIO
+
     public function eliminar() {
         $id = $_POST['id_usuario'] ?? null;
 
@@ -107,9 +107,9 @@ class UsuarioController {
         }
     }
 
-    /* =======================================
-       ACTUALIZAR PERFIL DE USUARIO LOGUEADO
-    ======================================= */
+
+       //ACTUALIZAR PERFIL DE USUARIO LOGUEADO
+
     public function editarPerfil() {
         if (!isset($_SESSION['usuario'])) {
             header("Location: ../vista/view/login.php");
@@ -139,9 +139,9 @@ class UsuarioController {
     }
 }
 
-/* =======================================
-   MANEJO DE ACCIONES POR POST
-======================================= */
+
+   //MANEJO DE ACCIONES POR POST
+
 $controller = new UsuarioController();
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['accion'])) {
@@ -162,9 +162,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['accion'])) {
     }
 }
 
-/* =======================================
-   MANEJO DE ACCIONES POR GET
-======================================= */
+
+//MANEJO DE ACCIONES POR GET
 if (isset($_GET['action'])) {
 
     switch ($_GET['action']) {

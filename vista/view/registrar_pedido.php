@@ -1,5 +1,7 @@
 <h2>Registrar Pedido</h2>
 <link rel="stylesheet" href="../css/pedido.css">
+<link rel="stylesheet" href="../CSS/link.css">
+ <link rel="stylesheet" href="../CSS/styles.css">
 <form action="../../controlador/PedidoController.php?accion=registrar" method="POST">
 
     <label>Cliente (ID):</label>
@@ -18,4 +20,4 @@
 </form>
 
 <br>
-<a href="pedidos.php">Volver al listado</a>
+<a class="link"  href="perfil_usuario.php">Volver </a>

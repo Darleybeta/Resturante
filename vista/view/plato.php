@@ -61,6 +61,8 @@ $platos = $controller->listarPlatos();
         <?php endforeach; ?>
     </table>
 <a class="link"  href="./usuarios.php">Adminitrar Usuarios</a>
+<a class="link"  href="./reservas.php">Adminitrar reservas</a>
+<a class="link"  href="./pedidos.php">Adminitrar pedidos</a>
 
     <?php endif; ?>
 </body>
